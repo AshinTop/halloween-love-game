@@ -4,7 +4,7 @@
 
 👻 2匹のおばけ、半分ずつのハート、そして1つのランタン。ルナとローズが8つのおばけ屋敷を抜けて帰れるよう、扉を開けたり、灯りを渡したりして助けてあげましょう。1人でキャラクターを切り替えても、同じ端末を囲んで相談しながら遊んでも楽しめます。
 
-**[ブラウザーで遊ぶ](https://halloween-love-game.crazy3d.org/)** · [全12作のハロウィンゲームを見る](https://github.com/AshinTop/halloween-games) · [⭐ GitHub で Star を付ける](https://github.com/AshinTop/halloween-love-game)
+**[ブラウザーで遊ぶ](https://crazy3d.org/halloween-love-game)** · [全12作のハロウィンゲームを見る](https://github.com/AshinTop/halloween-games) · [⭐ GitHub で Star を付ける](https://github.com/AshinTop/halloween-love-game)
 
 README は5言語に対応しています。**ゲーム内の表示は現在、英語と簡体字中国語のみ**で、文書の翻訳は画面の言語を変更しません。
 
@@ -90,6 +90,8 @@ npm test
 
 8部屋すべてのクリア手順、衝突、専用床、スイッチと扉、ランタンの受け渡し、霧への進入、不正な部屋リンクをチェックします。
 
+プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-love-game)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://halloween-love-game.crazy3d.org/?embed=1` を使用してください。下の iframe 例ではゲームのサブドメインを使用しています。
+
 ```html
 <iframe src="https://halloween-love-game.crazy3d.org/?embed=1"
   title="Haunted Hearts"
@@ -103,10 +105,10 @@ npm test
 
 ## ほかのハロウィンゲームもどうぞ
 
-- **[Moonlit Mirrors](https://halloween-mirror-hearts.crazy3d.org/)** · [ソース](https://github.com/AshinTop/halloween-mirror-hearts) — 鏡のように動く2匹のおばけを、同時に家へ導く。
-- **[Ghost Lanterns 3D](https://halloween-3d.crazy3d.org/)** · [ソース](https://github.com/AshinTop/halloween-3d) — Lights Out と魂のペアのルールで、かぼちゃの庭を点灯。
-- **[Witch’s Candy Blocks](https://halloween-block-blast.crazy3d.org/)** · [ソース](https://github.com/AshinTop/halloween-block-blast) — 8×8 の盤面にお菓子を置き、魔法の注文を完成。
-- **[Pumpkin Jam](https://halloween-sprunki.crazy3d.org/)** · [ソース](https://github.com/AshinTop/halloween-sprunki) — 4パートのモンスターバンドを作り、Ghost Echo で音を覚える。
+- **[Moonlit Mirrors](https://crazy3d.org/halloween-mirror-hearts)** · [ソース](https://github.com/AshinTop/halloween-mirror-hearts) — 鏡のように動く2匹のおばけを、同時に家へ導く。
+- **[Ghost Lanterns 3D](https://crazy3d.org/halloween-3d)** · [ソース](https://github.com/AshinTop/halloween-3d) — Lights Out と魂のペアのルールで、かぼちゃの庭を点灯。
+- **[Witch’s Candy Blocks](https://crazy3d.org/halloween-block-blast)** · [ソース](https://github.com/AshinTop/halloween-block-blast) — 8×8 の盤面にお菓子を置き、魔法の注文を完成。
+- **[Pumpkin Jam](https://crazy3d.org/halloween-sprunki)** · [ソース](https://github.com/AshinTop/halloween-sprunki) — 4パートのモンスターバンドを作り、Ghost Echo で音を覚える。
 
 ## 制作と応援
 

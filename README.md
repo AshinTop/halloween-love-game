@@ -4,7 +4,7 @@
 
 👻 Two little ghosts, two half-hearts, and one lantern to share. Guide Luna and Rose through eight haunted rooms where a helpful partner can open the way home. Play this gentle Halloween logic game alone by switching characters, or share one device and plan the next move together.
 
-**[Play online](https://halloween-love-game.crazy3d.org/)** · [Explore all 12 Halloween games](https://github.com/AshinTop/halloween-games) · [⭐ Star this repository](https://github.com/AshinTop/halloween-love-game)
+**[Play online](https://crazy3d.org/halloween-love-game)** · [Explore all 12 Halloween games](https://github.com/AshinTop/halloween-games) · [⭐ Star this repository](https://github.com/AshinTop/halloween-love-game)
 
 README translations cover five languages. The **game interface currently supports English and Simplified Chinese only**.
 
@@ -90,6 +90,8 @@ npm test
 
 The tests cover complete routes through all eight rooms, collisions, personal tiles, pressure gates, lantern passing, mist entry, and invalid room links.
 
+Player page: [Play on Crazy3D](https://crazy3d.org/halloween-love-game). For embedding, use the direct game URL `https://halloween-love-game.crazy3d.org/?embed=1`, not the Crazy3D page. Keep the iframe example below on the game subdomain.
+
 ```html
 <iframe src="https://halloween-love-game.crazy3d.org/?embed=1"
   title="Haunted Hearts"
@@ -103,10 +105,10 @@ See [EMBEDDING.md](EMBEDDING.md) for sizing, storage, input focus, and permissio
 
 ## More little Halloween adventures
 
-- **[Moonlit Mirrors](https://halloween-mirror-hearts.crazy3d.org/)** · [Source](https://github.com/AshinTop/halloween-mirror-hearts) — Guide two ghosts together through reflected puzzle boards.
-- **[Ghost Lanterns 3D](https://halloween-3d.crazy3d.org/)** · [Source](https://github.com/AshinTop/halloween-3d) — Light a pumpkin garden with classic Lights Out logic and soul links.
-- **[Witch’s Candy Blocks](https://halloween-block-blast.crazy3d.org/)** · [Source](https://github.com/AshinTop/halloween-block-blast) — Fit candy shapes into an 8×8 board and complete potion orders.
-- **[Pumpkin Jam](https://halloween-sprunki.crazy3d.org/)** · [Source](https://github.com/AshinTop/halloween-sprunki) — Build an original four-part monster band and try Ghost Echo.
+- **[Moonlit Mirrors](https://crazy3d.org/halloween-mirror-hearts)** · [Source](https://github.com/AshinTop/halloween-mirror-hearts) — Guide two ghosts together through reflected puzzle boards.
+- **[Ghost Lanterns 3D](https://crazy3d.org/halloween-3d)** · [Source](https://github.com/AshinTop/halloween-3d) — Light a pumpkin garden with classic Lights Out logic and soul links.
+- **[Witch’s Candy Blocks](https://crazy3d.org/halloween-block-blast)** · [Source](https://github.com/AshinTop/halloween-block-blast) — Fit candy shapes into an 8×8 board and complete potion orders.
+- **[Pumpkin Jam](https://crazy3d.org/halloween-sprunki)** · [Source](https://github.com/AshinTop/halloween-sprunki) — Build an original four-part monster band and try Ghost Echo.
 
 ## Credits and support
 

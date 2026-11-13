@@ -1,5 +1,13 @@
 # Embedding Haunted Hearts
 
+## Player page and iframe source / 玩家页面与嵌入地址
+
+- Player page / 玩家页面: [Crazy3D](https://crazy3d.org/halloween-love-game)
+- Iframe source / iframe 地址: `https://halloween-love-game.crazy3d.org/?embed=1`
+
+Use the game subdomain for iframe embedding, not the Crazy3D player page. 游戏嵌入请使用上面的独立子域名，不要嵌入 Crazy3D 游戏页面。
+
+
 Haunted Hearts is a static HTML/CSS/ES-module game with no build step, remote assets, or server API. Deploy the repository files together over HTTP(S); JavaScript modules do not support running this project directly from `file://`.
 
 ## Integration

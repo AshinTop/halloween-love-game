@@ -4,7 +4,7 @@
 
 👻 Dos fantasmas, dos medios corazones y una sola linterna. Acompaña a Luna y Rose por ocho habitaciones encantadas donde ayudar al otro abre el camino a casa. Puedes controlar a ambos personajes o compartir un dispositivo y decidir los movimientos en compañía.
 
-**[Jugar ahora](https://halloween-love-game.crazy3d.org/)** · [Ver los 12 juegos de Halloween](https://github.com/AshinTop/halloween-games) · [⭐ Dar una estrella en GitHub](https://github.com/AshinTop/halloween-love-game)
+**[Jugar ahora](https://crazy3d.org/halloween-love-game)** · [Ver los 12 juegos de Halloween](https://github.com/AshinTop/halloween-games) · [⭐ Dar una estrella en GitHub](https://github.com/AshinTop/halloween-love-game)
 
 El README está disponible en cinco idiomas. La **interfaz del juego solo ofrece inglés y chino simplificado**.
 
@@ -90,6 +90,8 @@ npm test
 
 Las pruebas cubren rutas completas de las ocho habitaciones, colisiones, casillas personales, placas, puertas, linterna, niebla y enlaces de habitación inválidos.
 
+Página para jugar: [Jugar en Crazy3D](https://crazy3d.org/halloween-love-game). Para incrustar el juego, utiliza la URL directa `https://halloween-love-game.crazy3d.org/?embed=1`, no la página de Crazy3D. El ejemplo de iframe de abajo conserva el subdominio del juego.
+
 ```html
 <iframe src="https://halloween-love-game.crazy3d.org/?embed=1"
   title="Haunted Hearts"
@@ -103,10 +105,10 @@ Consulta [EMBEDDING.md](EMBEDDING.md) para tamaño, almacenamiento, foco y permi
 
 ## Más pequeñas aventuras de Halloween
 
-- **[Moonlit Mirrors](https://halloween-mirror-hearts.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-mirror-hearts) — Guía a dos fantasmas a la vez por tableros reflejados.
-- **[Ghost Lanterns 3D](https://halloween-3d.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-3d) — Enciende un jardín de calabazas con lógica Lights Out y vínculos de almas.
-- **[Witch’s Candy Blocks](https://halloween-block-blast.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-block-blast) — Encaja dulces en un tablero de 8×8 y completa pedidos de pociones.
-- **[Pumpkin Jam](https://halloween-sprunki.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-sprunki) — Crea una banda de cuatro partes y prueba tu oído con Ghost Echo.
+- **[Moonlit Mirrors](https://crazy3d.org/halloween-mirror-hearts)** · [Código](https://github.com/AshinTop/halloween-mirror-hearts) — Guía a dos fantasmas a la vez por tableros reflejados.
+- **[Ghost Lanterns 3D](https://crazy3d.org/halloween-3d)** · [Código](https://github.com/AshinTop/halloween-3d) — Enciende un jardín de calabazas con lógica Lights Out y vínculos de almas.
+- **[Witch’s Candy Blocks](https://crazy3d.org/halloween-block-blast)** · [Código](https://github.com/AshinTop/halloween-block-blast) — Encaja dulces en un tablero de 8×8 y completa pedidos de pociones.
+- **[Pumpkin Jam](https://crazy3d.org/halloween-sprunki)** · [Código](https://github.com/AshinTop/halloween-sprunki) — Crea una banda de cuatro partes y prueba tu oído con Ghost Echo.
 
 ## Créditos y apoyo
 

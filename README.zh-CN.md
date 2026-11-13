@@ -4,7 +4,7 @@
 
 👻 两只小幽灵、两半爱心，还有一盏要轮流拿的灯。和露娜、罗丝一起穿过八个温柔的鬼屋房间：有时走向出口之前，要先为伙伴留一扇门。你可以独自切换角色解谜，也可以和身边的人共用一台设备，商量着轮流行动。
 
-**[立即试玩](https://halloween-love-game.crazy3d.org/)** · [浏览全部 12 款万圣节游戏](https://github.com/AshinTop/halloween-games) · [⭐ 在 GitHub 点亮 Star](https://github.com/AshinTop/halloween-love-game)
+**[立即试玩](https://crazy3d.org/halloween-love-game)** · [浏览全部 12 款万圣节游戏](https://github.com/AshinTop/halloween-games) · [⭐ 在 GitHub 点亮 Star](https://github.com/AshinTop/halloween-love-game)
 
 README 提供五种语言版本。**游戏界面目前仅支持英语和简体中文**；文档翻译不代表新增了对应界面语言。
 
@@ -90,6 +90,8 @@ npm test
 
 内置检查覆盖八关完整解法、墙壁与角色碰撞、专属地砖、踏板开门、传灯、进入迷雾及无效房间链接。
 
+玩家页面：[在 Crazy3D 游玩](https://crazy3d.org/halloween-love-game)。嵌入时使用游戏直连地址 `https://halloween-love-game.crazy3d.org/?embed=1`，不要把 Crazy3D 游戏介绍页用作 iframe；下方示例保留游戏子域名。
+
 ```html
 <iframe src="https://halloween-love-game.crazy3d.org/?embed=1"
   title="Haunted Hearts"
@@ -103,10 +105,10 @@ npm test
 
 ## 继续逛逛万圣节小游戏集
 
-- **[Moonlit Mirrors](https://halloween-mirror-hearts.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-mirror-hearts) — 用镜像移动同时引导两只幽灵回家。
-- **[Ghost Lanterns 3D](https://halloween-3d.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-3d) — 用翻灯规则与灵魂连线点亮南瓜花园。
-- **[Witch’s Candy Blocks](https://halloween-block-blast.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-block-blast) — 在 8×8 棋盘摆放糖果方块，完成魔药订单。
-- **[Pumpkin Jam](https://halloween-sprunki.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-sprunki) — 组建四声部小怪物乐队，再挑战幽灵回声。
+- **[Moonlit Mirrors](https://crazy3d.org/halloween-mirror-hearts)** · [源码](https://github.com/AshinTop/halloween-mirror-hearts) — 用镜像移动同时引导两只幽灵回家。
+- **[Ghost Lanterns 3D](https://crazy3d.org/halloween-3d)** · [源码](https://github.com/AshinTop/halloween-3d) — 用翻灯规则与灵魂连线点亮南瓜花园。
+- **[Witch’s Candy Blocks](https://crazy3d.org/halloween-block-blast)** · [源码](https://github.com/AshinTop/halloween-block-blast) — 在 8×8 棋盘摆放糖果方块，完成魔药订单。
+- **[Pumpkin Jam](https://crazy3d.org/halloween-sprunki)** · [源码](https://github.com/AshinTop/halloween-sprunki) — 组建四声部小怪物乐队，再挑战幽灵回声。
 
 ## 创作说明与支持
 
