@@ -46,7 +46,7 @@ README は5言語に対応しています。**ゲーム内の表示は現在、�
 
 クリアした部屋の最少手数、言語、音の設定は、現在のブラウザーに保存されます。再読み込みすると選択中の部屋を最初から始めるため、未クリアの移動途中までは復元しません。端末間の同期はありません。
 
-たとえば[部屋6のリンク](https://halloween-love-game.crazy3d.org/#room=6)は、その部屋の開始位置を開きます。共有では実際のクリア結果とリンクをコピーし、プレイ動画や手順の記録はアップロードしません。クリップボードが使えない場合は、手動でコピーできる文字を表示します。
+たとえば[部屋6のリンク](https://crazy3d.org/embed/halloween-love-game/#room=6)は、その部屋の開始位置を開きます。共有では実際のクリア結果とリンクをコピーし、プレイ動画や手順の記録はアップロードしません。クリップボードが使えない場合は、手動でコピーできる文字を表示します。
 
 ## 画面と紹介動画
 
@@ -54,7 +54,7 @@ README は5言語に対応しています。**ゲーム内の表示は現在、�
 
 実際のゲームを小さなブラウザー iframe で撮影した画面です。小窓の配置を示すもので、実機スマートフォンの検証ではありません。
 
-[動画プレーヤーと説明文](https://halloween-love-game.crazy3d.org/intro.html) · [MP4 をダウンロード](docs/media/intro.mp4)
+[動画プレーヤーと説明文](https://crazy3d.org/embed/halloween-love-game/intro.html) · [MP4 をダウンロード](docs/media/intro.mp4)
 
 **24秒の無音紹介動画**は、実際のスクリーンショットと字幕を組み合わせています。連続プレイの録画や効果音の試聴ではなく、画面と遊び方の紹介です。
 
@@ -90,10 +90,10 @@ npm test
 
 8部屋すべてのクリア手順、衝突、専用床、スイッチと扉、ランタンの受け渡し、霧への進入、不正な部屋リンクをチェックします。
 
-プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-love-game)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://halloween-love-game.crazy3d.org/?embed=1` を使用してください。下の iframe 例ではゲームのサブドメインを使用しています。
+プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-love-game)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://crazy3d.org/embed/halloween-love-game/?embed=1` を使用してください。
 
 ```html
-<iframe src="https://halloween-love-game.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/halloween-love-game/?embed=1"
   title="Haunted Hearts"
   style="display:block;width:100%;height:521px;border:0"
   allow="fullscreen" allowfullscreen></iframe>
