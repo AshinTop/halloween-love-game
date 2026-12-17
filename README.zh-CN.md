@@ -46,7 +46,7 @@ README 提供五种语言版本。**游戏界面目前仅支持英语和简体�
 
 已完成房间的最佳步数、语言和音效偏好保存在当前浏览器。刷新后会重新开始当前房间，不恢复尚未通关时逐步移动的过程。不同设备之间不自动同步。
 
-例如[第六个房间](https://halloween-love-game.crazy3d.org/#room=6)的链接会从该关起点开始。分享功能复制真实通关步数和房间链接，不上传回放；剪贴板不可用时，会显示文字供手动复制。
+例如[第六个房间](https://crazy3d.org/embed/halloween-love-game/#room=6)的链接会从该关起点开始。分享功能复制真实通关步数和房间链接，不上传回放；剪贴板不可用时，会显示文字供手动复制。
 
 ## 实机界面截图与视频介绍
 
@@ -54,7 +54,7 @@ README 提供五种语言版本。**游戏界面目前仅支持英语和简体�
 
 实际游戏在紧凑浏览器 iframe 中的截图，用于展示小窗口布局，不代表实体手机测试。
 
-[打开视频播放器与文字介绍](https://halloween-love-game.crazy3d.org/intro.html) · [下载 MP4](docs/media/intro.mp4)
+[打开视频播放器与文字介绍](https://crazy3d.org/embed/halloween-love-game/intro.html) · [下载 MP4](docs/media/intro.mp4)
 
 **24 秒无声介绍视频**由真实游戏截图与字幕编排而成，用于介绍画面与玩法，并非连续操作录像或音效演示。
 
@@ -90,10 +90,10 @@ npm test
 
 内置检查覆盖八关完整解法、墙壁与角色碰撞、专属地砖、踏板开门、传灯、进入迷雾及无效房间链接。
 
-玩家页面：[在 Crazy3D 游玩](https://crazy3d.org/halloween-love-game)。嵌入时使用游戏直连地址 `https://halloween-love-game.crazy3d.org/?embed=1`，不要把 Crazy3D 游戏介绍页用作 iframe；下方示例保留游戏子域名。
+玩家页面：[在 Crazy3D 游玩](https://crazy3d.org/halloween-love-game)。嵌入时使用游戏直连地址 `https://crazy3d.org/embed/halloween-love-game/?embed=1`，不要把 Crazy3D 游戏介绍页用作 iframe；
 
 ```html
-<iframe src="https://halloween-love-game.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/halloween-love-game/?embed=1"
   title="Haunted Hearts"
   style="display:block;width:100%;height:521px;border:0"
   allow="fullscreen" allowfullscreen></iframe>

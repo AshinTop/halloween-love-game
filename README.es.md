@@ -46,7 +46,7 @@ Coloca primero al personaje que ayuda a abrir la puerta. Deja espacio para que a
 
 Los mejores resultados por habitación y las preferencias de idioma y sonido se guardan en este navegador. Recargar reinicia la habitación seleccionada; no recupera los movimientos de una partida sin terminar. Los registros no se sincronizan entre dispositivos.
 
-El enlace a la [habitación 6](https://halloween-love-game.crazy3d.org/#room=6), por ejemplo, empieza ese reto desde el principio. Compartir copia tu resultado real y el enlace, sin subir una repetición. Si falla el portapapeles, aparece el texto para copiarlo manualmente.
+El enlace a la [habitación 6](https://crazy3d.org/embed/halloween-love-game/#room=6), por ejemplo, empieza ese reto desde el principio. Compartir copia tu resultado real y el enlace, sin subir una repetición. Si falla el portapapeles, aparece el texto para copiarlo manualmente.
 
 ## Capturas y presentación en vídeo
 
@@ -54,7 +54,7 @@ El enlace a la [habitación 6](https://halloween-love-game.crazy3d.org/#room=6),
 
 Captura real dentro de un iframe compacto. Muestra la distribución en una ventana pequeña, no una prueba en un teléfono físico.
 
-[Reproductor y transcripción](https://halloween-love-game.crazy3d.org/intro.html) · [Descargar el MP4](docs/media/intro.mp4)
+[Reproductor y transcripción](https://crazy3d.org/embed/halloween-love-game/intro.html) · [Descargar el MP4](docs/media/intro.mp4)
 
 La **presentación de 24 segundos, sin sonido**, combina capturas reales y rótulos. Es un recorrido visual, no una partida grabada de forma continua ni una muestra de audio.
 
@@ -90,10 +90,10 @@ npm test
 
 Las pruebas cubren rutas completas de las ocho habitaciones, colisiones, casillas personales, placas, puertas, linterna, niebla y enlaces de habitación inválidos.
 
-Página para jugar: [Jugar en Crazy3D](https://crazy3d.org/halloween-love-game). Para incrustar el juego, utiliza la URL directa `https://halloween-love-game.crazy3d.org/?embed=1`, no la página de Crazy3D. El ejemplo de iframe de abajo conserva el subdominio del juego.
+Página para jugar: [Jugar en Crazy3D](https://crazy3d.org/halloween-love-game). Para incrustar el juego, utiliza la URL directa `https://crazy3d.org/embed/halloween-love-game/?embed=1`, no la página de Crazy3D. El ejemplo de iframe de abajo
 
 ```html
-<iframe src="https://halloween-love-game.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/halloween-love-game/?embed=1"
   title="Haunted Hearts"
   style="display:block;width:100%;height:521px;border:0"
   allow="fullscreen" allowfullscreen></iframe>

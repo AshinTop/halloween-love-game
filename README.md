@@ -46,7 +46,7 @@ Plan the helper’s position before sending a ghost through a gate. Leave a squa
 
 Completed-room best move counts, language, and sound preferences stay in the current browser. Reloading restarts the selected room; unfinished individual moves are not resumed. Records do not synchronize across devices.
 
-A link such as [room 6](https://halloween-love-game.crazy3d.org/#room=6) starts that room from the beginning. Sharing copies your actual completion result and a room link, without uploading a replay. If the clipboard is unavailable, the text appears for manual copying.
+A link such as [room 6](https://crazy3d.org/embed/halloween-love-game/#room=6) starts that room from the beginning. Sharing copies your actual completion result and a room link, without uploading a replay. If the clipboard is unavailable, the text appears for manual copying.
 
 ## Screenshots and video
 
@@ -54,7 +54,7 @@ A link such as [room 6](https://halloween-love-game.crazy3d.org/#room=6) starts 
 
 Actual game screenshot from a compact browser iframe; this demonstrates the small-window layout, not a physical-phone test.
 
-[Video player and transcript](https://halloween-love-game.crazy3d.org/intro.html) · [Download the MP4](docs/media/intro.mp4)
+[Video player and transcript](https://crazy3d.org/embed/halloween-love-game/intro.html) · [Download the MP4](docs/media/intro.mp4)
 
 The **24-second silent introduction** combines actual screenshots and captions. It is a visual tour, not continuous gameplay footage or an audio demonstration.
 
@@ -90,10 +90,10 @@ npm test
 
 The tests cover complete routes through all eight rooms, collisions, personal tiles, pressure gates, lantern passing, mist entry, and invalid room links.
 
-Player page: [Play on Crazy3D](https://crazy3d.org/halloween-love-game). For embedding, use the direct game URL `https://halloween-love-game.crazy3d.org/?embed=1`, not the Crazy3D page. Keep the iframe example below on the game subdomain.
+Player page: [Play on Crazy3D](https://crazy3d.org/halloween-love-game). For embedding, use the direct game URL `https://crazy3d.org/embed/halloween-love-game/?embed=1`, not the Crazy3D page.
 
 ```html
-<iframe src="https://halloween-love-game.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/halloween-love-game/?embed=1"
   title="Haunted Hearts"
   style="display:block;width:100%;height:521px;border:0"
   allow="fullscreen" allowfullscreen></iframe>

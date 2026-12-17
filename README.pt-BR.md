@@ -46,7 +46,7 @@ Posicione primeiro quem vai ajudar a abrir a passagem. Reserve espaço para os d
 
 Os melhores resultados por sala e as preferências de idioma e som ficam neste navegador. Recarregar reinicia a sala selecionada; os movimentos de uma tentativa incompleta não são retomados. Não há sincronização entre aparelhos.
 
-Um link como o da [sala 6](https://halloween-love-game.crazy3d.org/#room=6) abre o desafio desde o início. Compartilhar copia o resultado real e o link, sem enviar um replay. Se o navegador bloquear a área de transferência, o texto aparece para cópia manual.
+Um link como o da [sala 6](https://crazy3d.org/embed/halloween-love-game/#room=6) abre o desafio desde o início. Compartilhar copia o resultado real e o link, sem enviar um replay. Se o navegador bloquear a área de transferência, o texto aparece para cópia manual.
 
 ## Capturas de tela e vídeo de apresentação
 
@@ -54,7 +54,7 @@ Um link como o da [sala 6](https://halloween-love-game.crazy3d.org/#room=6) abre
 
 Captura real em um iframe compacto. Ela mostra o layout em uma janela pequena, não um teste em celular físico.
 
-[Player de vídeo e transcrição](https://halloween-love-game.crazy3d.org/intro.html) · [Baixar o MP4](docs/media/intro.mp4)
+[Player de vídeo e transcrição](https://crazy3d.org/embed/halloween-love-game/intro.html) · [Baixar o MP4](docs/media/intro.mp4)
 
 A **apresentação de 24 segundos, sem áudio**, combina capturas reais e legendas. É um passeio visual, não uma partida gravada continuamente nem uma demonstração sonora.
 
@@ -90,10 +90,10 @@ npm test
 
 Os testes verificam as rotas completas das oito salas, colisões, pisos exclusivos, placas, portões, troca da lanterna, entrada na névoa e links de sala inválidos.
 
-Página para jogar: [Jogar na Crazy3D](https://crazy3d.org/halloween-love-game). Para incorporar o jogo, use o endereço direto `https://halloween-love-game.crazy3d.org/?embed=1`, não a página da Crazy3D. O exemplo de iframe abaixo mantém o subdomínio do jogo.
+Página para jogar: [Jogar na Crazy3D](https://crazy3d.org/halloween-love-game). Para incorporar o jogo, use o endereço direto `https://crazy3d.org/embed/halloween-love-game/?embed=1`, não a página da Crazy3D.
 
 ```html
-<iframe src="https://halloween-love-game.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/halloween-love-game/?embed=1"
   title="Haunted Hearts"
   style="display:block;width:100%;height:521px;border:0"
   allow="fullscreen" allowfullscreen></iframe>
